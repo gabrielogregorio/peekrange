@@ -2,6 +2,8 @@
 
 # Peekrange
 
+**[▶ Jogar agora](https://gabrielogregorio.github.io/peekrange/)**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-20232A?logo=react)
 ![three.js](https://img.shields.io/badge/three.js-000000?logo=threedotjs)
@@ -12,7 +14,7 @@
 
 Treino de mira FPS que roda no navegador: alvos de 5 a 100 m, combate contra bots de 11 níveis e conversor de sensibilidade que aceita qualquer jogo. Sem conta e sem servidor: as configurações ficam no seu navegador.
 
-![Menu, modos Estáticos, Espalhados, Contra o tempo e Combate](docs/demo.gif)
+[![Menu, modos Estáticos, Espalhados, Contra o tempo e Combate](docs/demo.gif)](https://gabrielogregorio.github.io/peekrange/)
 
 ## Modos
 
